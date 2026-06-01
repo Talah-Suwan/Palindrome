@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Palindrome", "Palindrome\Palindrome.vcxproj", "{722ABAE0-97F6-4FA3-BC8C-F364191B94FA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{722ABAE0-97F6-4FA3-BC8C-F364191B94FA}.Debug|x64.ActiveCfg = Debug|x64
+		{722ABAE0-97F6-4FA3-BC8C-F364191B94FA}.Debug|x64.Build.0 = Debug|x64
+		{722ABAE0-97F6-4FA3-BC8C-F364191B94FA}.Debug|x86.ActiveCfg = Debug|Win32
+		{722ABAE0-97F6-4FA3-BC8C-F364191B94FA}.Debug|x86.Build.0 = Debug|Win32
+		{722ABAE0-97F6-4FA3-BC8C-F364191B94FA}.Release|x64.ActiveCfg = Release|x64
+		{722ABAE0-97F6-4FA3-BC8C-F364191B94FA}.Release|x64.Build.0 = Release|x64
+		{722ABAE0-97F6-4FA3-BC8C-F364191B94FA}.Release|x86.ActiveCfg = Release|Win32
+		{722ABAE0-97F6-4FA3-BC8C-F364191B94FA}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1087C3E5-A2B6-4A06-A60F-EEAF2EB60FEF}
+	EndGlobalSection
+EndGlobal
